@@ -42,6 +42,32 @@ N+1       RECAP     the whole thing as a list. This is the screenshot slide.
 LAST      CTA       one action. Save, comment a keyword, or follow. One.
 ```
 
+## The nine carousel types
+
+Pick the type before writing a slide. The type decides the cover, the middle
+and the CTA. Rotate types across the week: a grid of one type tires followers.
+Stories bring follows; lists, breakdowns and comparisons bring saves and DMs.
+
+| Type | Use when | Cover pattern | Middle slides | Best CTA |
+|---|---|---|---|---|
+| **Step-by-step** | a process with an order | "How to X in N steps" | one step per slide, numbered | Save |
+| **List** | several parallel items, no order | "N things / mistakes / signs" | one item per slide | Save or send |
+| **Storytelling** | a scene with a cost and a lesson | open mid-scene, place + emotion | follow the storytelling framework, one beat per 1–2 slides | Comment a keyword |
+| **Hot take** | a belief the audience holds that you disagree with | the contrarian line itself | why people think it, why it's wrong, what to do instead | Comment (agree/disagree) |
+| **Breakdown** | a concept, term or document people misread | "What X actually means" | split it into parts, one per slide, plain words | Save |
+| **Save for later** | reference material: checklist, template, script | "Save this before you need it" | dense but scannable, the recap is the whole post | Save |
+| **News** | something changed that affects the audience | the change + who it hits | what changed, what it means, what to do now | Follow or comment |
+| **Eye candy** | a strong visual or a single quotable idea | the image or line carries it | few words, mood over information | Send |
+| **This vs that** | two options people confuse or compare | "X vs Y" or "X or Y?" | same criteria side by side, one criterion per slide, then the verdict | Comment a keyword |
+
+Rules that apply to every type:
+
+- Slide 2 stands alone. Instagram can show the carousel again starting from
+  slide 2, so it must make sense without the cover (a recap, or the stake).
+- One type per carousel. A story that turns into a list halfway loses both.
+- The recap slide matches the type: steps in order, the list, the verdict, the
+  checklist. For storytelling, the lesson in one line.
+
 ## Slide copy rules
 
 - **The cover is 80% of the result.** Six words. Big. Nothing on the deck saves
